@@ -9,7 +9,7 @@ I'm a Data analyst who loves transforming raw data,into clear, meaningful insigh
 
 ## My Project
 -sales Performance dashboard (https://github.com/Ifeoluwa-portfolio/sales-performance-dashboard)
-- MYSQL Project (https://github.com/Ifeoluwa-portfolio/MySQL-project-)
+- park employee analysis (https://github.com/Ifeoluwa-portfolio/parks-employee-analysis)
 - Data analysis machine learning tasks (https://github.com/Ifeoluwa-portfolio/-Data-Analysis-Machine-Learning-Tasks)
 
 ## Connect me 
