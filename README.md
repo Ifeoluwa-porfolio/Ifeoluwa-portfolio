@@ -10,6 +10,7 @@ I'm a Data analyst who loves transforming raw data,into clear, meaningful insigh
 ## My Project
 -sales Performance dashboard (https://github.com/Ifeoluwa-portfolio/sales-performance-dashboard)
 - MYSQL Project (https://github.com/Ifeoluwa-portfolio/MySQL-project-)
+- Data analysis machine learning tasks (https://github.com/Ifeoluwa-portfolio/-Data-Analysis-Machine-Learning-Tasks)
 
 ## Connect me 
 [Linkedln](www.linkedin.com/in/oguntula-ifeoluwa)
